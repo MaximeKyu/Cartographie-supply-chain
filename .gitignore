@@ -1,0 +1,11 @@
+# Fichiers système et dossiers VS Code
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environnements virtuels Python (si vous en utilisez)
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc

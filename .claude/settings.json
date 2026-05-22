@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Write(*)",
+      "Edit(*)",
+      "Bash(git *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "WebFetch(domain:*)",
+      "Skill(*)",
+      "PowerShell(*)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(Remove-Item * -Recurse -Force)"
+    ]
+  },
+  "enabledPlugins": {
+    "skills@anthropic-tools": true,
+    "playwright@claude-plugins-official": true
+  }
+}
