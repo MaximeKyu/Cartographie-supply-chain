@@ -96,18 +96,21 @@ Application SaaS multi-tenant permettant à une marque de cartographier l'ensemb
 | Depuis quelle année | Nombre | Non |
 
 ### Sites de production
-| Champ | Type | Obligatoire |
-|-------|------|-------------|
-| Nombre de sites | Nombre | Oui |
-| Adresse(s) des sites de production | Texte (multi) | Oui |
-| Effectif total | Nombre | Non |
 
-### Savoir-faire & activité
+> Section répétable : l'acteur peut ajouter autant de sites que nécessaire. Chaque site a ses propres champs.
+
+**Par site (répétable) :**
 | Champ | Type | Obligatoire |
 |-------|------|-------------|
-| Secteur d'activité | Liste déroulante | Oui |
-| Produits / Services fournis | Texte | Oui |
-| Procédés de fabrication | Texte | Non |
+| Nom du site | Texte | Oui |
+| Adresse complète | Autocomplete adresse (API) | Oui |
+| Ville | Texte (rempli automatiquement) | Oui |
+| Pays | Liste déroulante (rempli automatiquement) | Oui |
+| Coordonnées GPS | Lat/Lng (calculées automatiquement) | Oui |
+| Effectif du site | Nombre | Non |
+| Secteur d'activité du site | Liste déroulante | Oui |
+| Produits / Services fournis sur ce site | Texte | Oui |
+| Savoir-faire / Procédés de fabrication | Texte | Non |
 
 ### Certifications
 | Champ | Type | Obligatoire |
